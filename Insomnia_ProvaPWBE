@@ -1,0 +1,296 @@
+type: spec.insomnia.rest/5.0
+name: Prova PWBE
+meta:
+  id: wrk_c4e9c57b842a49d5a12584fb86ab6a4b
+  created: 1758283145361
+  modified: 1758291316961
+  description: ""
+collection:
+  - name: Loja
+    meta:
+      id: fld_a39e374b28dc49f89011b4e6e34e964a
+      created: 1758287986664
+      modified: 1758287986664
+      sortKey: -1758287986664
+      description: ""
+    children:
+      - name: Registro
+        meta:
+          id: fld_5f9cb802ee8b4f899ab200defae8dd74
+          created: 1758287999831
+          modified: 1758288003195
+          sortKey: -1758288003171
+          description: ""
+        children:
+          - url: ""
+            name: Cadastrar
+            meta:
+              id: req_da19f1106d554792bef21fb9faa8abbe
+              created: 1758288089138
+              modified: 1758290452567
+              isPrivate: false
+              description: ""
+              sortKey: -1758288089138
+            method: POST
+            headers:
+              - name: User-Agent
+                value: insomnia/11.6.1
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/clientes
+            name: Buscar
+            meta:
+              id: req_b5f59f57f94849128d0215bb4347a15b
+              created: 1758288185446
+              modified: 1758290436739
+              isPrivate: false
+              description: ""
+              sortKey: -1758288185446
+            method: GET
+            headers:
+              - name: User-Agent
+                value: insomnia/11.6.1
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/clientes
+            name: Listar
+            meta:
+              id: req_cd11f31fbce3429282d21e970e94cfb5
+              created: 1758288216251
+              modified: 1758290433688
+              isPrivate: false
+              description: ""
+              sortKey: -1758288216251
+            method: GET
+            headers:
+              - name: User-Agent
+                value: insomnia/11.6.1
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+      - name: Produtos
+        meta:
+          id: fld_6651e605e7534150afddbd6bcd8aeead
+          created: 1758288309789
+          modified: 1758288350766
+          sortKey: -1758288003271
+          description: ""
+        children:
+          - url: http://localhost:3000/clientes
+            name: Listar
+            meta:
+              id: req_b7c4ed8b8c914941a406ab215eff1da7
+              created: 1758288355668
+              modified: 1758290416206
+              isPrivate: false
+              description: ""
+              sortKey: -1758288355668
+            method: GET
+            headers:
+              - name: User-Agent
+                value: insomnia/11.6.1
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/clientes
+            name: Buscar
+            meta:
+              id: req_07210f3252f941a3a7ec86a240901a59
+              created: 1758288400677
+              modified: 1758290409620
+              isPrivate: false
+              description: ""
+              sortKey: -1758288400677
+            method: GET
+            headers:
+              - name: User-Agent
+                value: insomnia/11.6.1
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: ""
+            name: Cadastrar
+            meta:
+              id: req_405753995eed471da463bc3f7624c579
+              created: 1758288404123
+              modified: 1758288481223
+              isPrivate: false
+              description: ""
+              sortKey: -1758288404123
+            method: POST
+            headers:
+              - name: User-Agent
+                value: insomnia/11.6.1
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/produtos/789
+            name: Alterar
+            meta:
+              id: req_e7f2ca3dbc704d11b69c9fe70ec15a1f
+              created: 1758288412936
+              modified: 1758291151732
+              isPrivate: false
+              description: ""
+              sortKey: -1758288412936
+            method: PATCH
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                     "preco": "190,00"
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+                id: pair_2c916d02875149aea2d61f5c2a5f79d3
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+      - name: Clientes
+        meta:
+          id: fld_74ad38bc84c643199851059850e35972
+          created: 1758288522523
+          modified: 1758288542934
+          sortKey: -1758288003371
+          description: ""
+        children:
+          - url: http://localhost:3000/clientes
+            name: Listar
+            meta:
+              id: req_e85ef501d0024027bdea575d0da3d9e9
+              created: 1758288529320
+              modified: 1758289483912
+              isPrivate: false
+              description: ""
+              sortKey: -1758288529320
+            method: GET
+            headers:
+              - name: User-Agent
+                value: insomnia/11.6.1
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/clientes
+            name: Buscar
+            meta:
+              id: req_feed789073f2472598cdfb3413731e4e
+              created: 1758288543853
+              modified: 1758289455813
+              isPrivate: false
+              description: ""
+              sortKey: -1758288543853
+            method: GET
+            headers:
+              - name: User-Agent
+                value: insomnia/11.6.1
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: localhost:3000
+            name: Cadastrar
+            meta:
+              id: req_eb0aa0105c6c4d2ba14dd1aa8d2b6b5d
+              created: 1758288545788
+              modified: 1758291272138
+              isPrivate: false
+              description: ""
+              sortKey: -1758288545788
+            method: POST
+            headers:
+              - name: User-Agent
+                value: insomnia/11.6.1
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: ""
+            name: Apagar
+            meta:
+              id: req_ef9b3be512fd41799c0a67930df502a6
+              created: 1758288553988
+              modified: 1758290702344
+              isPrivate: false
+              description: ""
+              sortKey: -1758288553988
+            method: DELETE
+            headers:
+              - name: User-Agent
+                value: insomnia/11.6.1
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_03a2bd727a588ea26f83010570d7695e3ed96bf9
+    created: 1758283145376
+    modified: 1758283145376
+environments:
+  name: Base Environment
+  meta:
+    id: env_03a2bd727a588ea26f83010570d7695e3ed96bf9
+    created: 1758283145370
+    modified: 1758283145370
+    isPrivate: false
+spec:
+  meta:
+    id: spc_317760521501421d939dacc386469364
+    created: 1758283145367
+    modified: 1758291316958
